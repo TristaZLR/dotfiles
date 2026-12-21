@@ -53,6 +53,12 @@ in
     };
   };
 
+  # GitHub CLI; also registers itself as git's credential helper for github.com.
+  programs.gh = {
+    enable = true;
+    settings.git_protocol = "https";
+  };
+
   # Edit-in-place: the real file stays in my repo, ~/.config just points at it.
   home.file.".config/wezterm".source =
     config.lib.file.mkOutOfStoreSymlink "${dotfiles}/home/.config/wezterm";
