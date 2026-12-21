@@ -3,6 +3,8 @@ local wezterm = require("wezterm")
 local config = wezterm.config_builder()
 
 config.color_scheme = "Monokai Pro Ristretto (Gogh)"
+-- Load Home Manager's fonts directly; macOS may not register them until re-login.
+config.font_dirs = { wezterm.home_dir .. "/Library/Fonts/HomeManager" }
 config.font = wezterm.font("Hack Nerd Font")
 config.font_size = 15.0
 config.window_background_opacity = 0.6

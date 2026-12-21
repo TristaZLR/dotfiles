@@ -28,6 +28,7 @@
   nix-homebrew = {
     enable = true;
     inherit user;
+    autoMigrate = true;  # adopt an existing /opt/homebrew install
   };
   homebrew = {
     enable = true;
@@ -39,7 +40,6 @@
     ];
     casks = [
       "wezterm"
-      "claude-code"
     ];
   };
 }

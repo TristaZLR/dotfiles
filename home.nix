@@ -21,6 +21,8 @@ in
   ];
   fonts.fontconfig.enable = true;
   home.sessionVariables.EDITOR = "nvim";
+  # Claude Code's native installer puts its binary here.
+  home.sessionPath = [ "$HOME/.local/bin" ];
 
   programs.zsh = {
     enable = true;
@@ -50,6 +52,14 @@ in
         error_symbol = "[❯](red)";
       };
       cmd_duration.format = "[$duration]($style) ";
+    };
+  };
+
+  programs.git = {
+    enable = true;
+    settings.user = {
+      name = "TristaZLR";
+      email = "tristazlr@gmail.com";
     };
   };
 
