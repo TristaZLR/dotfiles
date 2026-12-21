@@ -19,3 +19,9 @@ agent_panel_sort = "spaces"
 [theme]
 # Follow the host terminal's palette so herdr's sidebar matches whatever WezTerm color scheme is active.
 name = "terminal"
+
+[theme.custom]
+# Leave backgrounds as the terminal default so WezTerm's window transparency shows through;
+# an explicit color here would be painted opaque.
+panel_bg = "reset"
+sidebar_bg = "reset"
